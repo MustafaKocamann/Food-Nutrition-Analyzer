@@ -1,0 +1,25 @@
+app:
+  name: "Food Nutrition Analyzer"
+  version: "0.1.0"
+
+llm:
+  provider: "gemini"
+  model: "gemini-3.5-flash"
+  fallback_models:
+    - "gemini-2.5-flash"
+    - "gemini-2.0-flash"
+  temperature: 0.3
+  max_output_tokens: 1400
+  retry_attempts: 3
+  retry_delay_seconds: 2
+
+paths:
+  data_dir: "data"
+  nutrition_data: "data/nutrition_data.txt"
+
+logging:
+  level: "INFO"
+
+rag:
+  enabled: true
+  top_k: 5

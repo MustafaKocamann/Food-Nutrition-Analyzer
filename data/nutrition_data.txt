@@ -1,0 +1,55 @@
+Bananas are an excellent source of potassium, vitamin B6, and vitamin C. They provide natural carbohydrates that help maintain energy levels and support muscle function. Bananas also contain dietary fiber, which promotes healthy digestion.
+
+Apples are low in calories and rich in dietary fiber, vitamin C, and antioxidants such as quercetin. Regular apple consumption may contribute to heart health and improved digestive function due to their soluble fiber content.
+
+Avocados are rich in healthy monounsaturated fats, potassium, folate, magnesium, and vitamin E. They support cardiovascular health, improve nutrient absorption, and provide long-lasting energy. Despite their higher calorie content, they are considered a nutrient-dense food.
+
+Spinach is a leafy green vegetable packed with iron, calcium, magnesium, vitamin A, vitamin C, vitamin K, and folate. It supports bone health, immune function, and red blood cell production while being naturally low in calories.
+
+Broccoli is an excellent source of vitamin C, vitamin K, folate, and fiber. It also contains sulforaphane, a plant compound with antioxidant properties. Broccoli supports immune health and may help reduce inflammation.
+
+Carrots are high in beta-carotene, which the body converts into vitamin A. They also provide fiber, potassium, and antioxidants that support eye health, healthy skin, and immune function.
+
+Sweet potatoes are rich in complex carbohydrates, dietary fiber, vitamin A, potassium, and manganese. They provide sustained energy and help maintain healthy blood sugar levels when consumed as part of a balanced diet.
+
+Eggs are one of the highest-quality sources of complete protein. They contain vitamin B12, choline, selenium, and vitamin D. Eggs support muscle development, brain health, and overall cellular function.
+
+Greek yogurt is high in protein, calcium, probiotics, and vitamin B12. It supports gut health by promoting beneficial bacteria and contributes to strong bones and muscles.
+
+Oats are rich in soluble fiber, particularly beta-glucan, which may help lower LDL cholesterol levels. They also contain manganese, phosphorus, magnesium, and complex carbohydrates that provide long-lasting energy.
+
+Almonds are nutrient-dense nuts containing healthy fats, protein, fiber, vitamin E, magnesium, and calcium. Regular almond consumption may support heart health, blood sugar regulation, and satiety.
+
+Salmon is an excellent source of high-quality protein and omega-3 fatty acids, including EPA and DHA. It also provides vitamin D, vitamin B12, selenium, and potassium. Salmon supports cardiovascular health, brain function, and reduces inflammation.
+
+Chicken breast is a lean source of protein with low saturated fat. It contains niacin, phosphorus, selenium, and vitamin B6, making it ideal for muscle growth and weight management.
+
+Brown rice is a whole grain that provides complex carbohydrates, fiber, magnesium, phosphorus, and B vitamins. Compared to white rice, it has a lower glycemic impact and supports digestive health.
+
+Blueberries are rich in antioxidants called anthocyanins, along with vitamin C, vitamin K, and dietary fiber. They may improve memory, reduce oxidative stress, and support cardiovascular health.
+
+Oranges are well known for their high vitamin C content. They also provide potassium, folate, and antioxidants that strengthen the immune system and support healthy skin.
+
+Tomatoes contain vitamin C, potassium, folate, and lycopene, a powerful antioxidant associated with heart health and reduced oxidative damage. They are low in calories and commonly included in balanced diets.
+
+Walnuts are an excellent source of plant-based omega-3 fatty acids, antioxidants, protein, and healthy fats. They may contribute to improved brain function and cardiovascular health.
+
+Lentils are rich in plant protein, dietary fiber, iron, folate, and potassium. They are commonly recommended for vegetarian diets and help promote satiety and stable blood sugar levels.
+
+Chia seeds are a nutrient-rich superfood containing omega-3 fatty acids, fiber, calcium, magnesium, and protein. They absorb water efficiently, helping increase fullness while supporting digestive health.
+
+Foods high in potassium include bananas, avocados, spinach, sweet potatoes, salmon, potatoes, oranges, yogurt, beans, and lentils.
+
+Foods rich in protein include eggs, chicken breast, salmon, Greek yogurt, lentils, almonds, walnuts, and chia seeds.
+
+Foods high in dietary fiber include oats, apples, broccoli, carrots, lentils, chia seeds, brown rice, blueberries, and sweet potatoes.
+
+Healthy fat sources include avocados, almonds, walnuts, salmon, chia seeds, and olive oil.
+
+Foods rich in vitamin C include oranges, broccoli, strawberries, bell peppers, tomatoes, blueberries, and spinach.
+
+Iron-rich foods include spinach, lentils, beans, pumpkin seeds, beef, and fortified cereals.
+
+Calcium-rich foods include Greek yogurt, milk, cheese, almonds, chia seeds, spinach, and broccoli.
+
+Magnesium-rich foods include spinach, almonds, avocados, oats, walnuts, dark chocolate, and pumpkin seeds.
